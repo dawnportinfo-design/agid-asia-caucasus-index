@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-asia-caucasus-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-am",
+      "kind": "country-parent",
+      "region": "caucasus",
+      "countryCode": "AM",
+      "countryName": "Armenia",
+      "parentRepository": "agid-asia-caucasus-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Armenia; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-az",
+      "kind": "country-parent",
+      "region": "caucasus",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "parentRepository": "agid-asia-caucasus-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Azerbaijan; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-ge",
+      "kind": "country-parent",
+      "region": "caucasus",
+      "countryCode": "GE",
+      "countryName": "Georgia",
+      "parentRepository": "agid-asia-caucasus-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Georgia; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    }
+  ]
+}

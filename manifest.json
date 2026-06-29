@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-asia-caucasus-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "asia",
+  "region": "caucasus",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-asia-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T04:53:08.138Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-am",
+      "kind": "country-parent",
+      "countryCode": "AM",
+      "countryName": "Armenia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-az",
+      "kind": "country-parent",
+      "countryCode": "AZ",
+      "countryName": "Azerbaijan",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-ge",
+      "kind": "country-parent",
+      "countryCode": "GE",
+      "countryName": "Georgia",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}
